@@ -1,39 +1,42 @@
-# Hi, I'm Ertugrul Unlu
-
-**Artificial Intelligence student at Utrecht University | AI Engineering & Automation**
-
-I am interested in building practical AI systems that connect machine learning, software engineering and real-world problems. My interests also include cybersecurity, self-hosted infrastructure and entrepreneurship.
-
-## Current focus
-
-- Retrieval-augmented generation (RAG) and grounded language model applications
-- AI agents and workflow automation
-- Python and software engineering
-- Cybersecurity and self-hosted infrastructure
-
-## Portfolio
-
-| Project | Description | Status |
-| --- | --- | --- |
-| RAG Knowledge Assistant | Document retrieval, source-grounded answers and evaluation of retrieval quality | In development |
-| AI Deal Finder | Exploring automated marketplace monitoring and opportunity detection | In development |
-| Self-hosted lab | Hands-on experimentation with Docker, TrueNAS and self-hosted services | Personal project |
-
-## Technologies and tools
-
-**Programming:** Python · C# / .NET
-
-**Infrastructure:** Docker · Linux · TrueNAS
-
-**Tools and areas of interest:** Git · GitHub · n8n · AI workflows
-
-## Education
-
-BSc Artificial Intelligence — Utrecht University, Netherlands
-
-## Contact
-
-Feel free to connect through [GitHub](https://github.com/Ertugrul867).
+<h1 align="center">Ertugrul Unlu</h1>
+<p align="center"><strong>Artificial Intelligence Student · AI Engineering & Automation</strong></p>
+<p align="center">Utrecht University &nbsp;|&nbsp; The Netherlands</p>
 
 ---
-*Learning by building, testing and improving practical systems.*
+
+### About me
+
+I am a BSc Artificial Intelligence student at Utrecht University, interested in applying AI and software engineering to practical problems. Alongside my studies, I explore automation, cybersecurity and self-hosted infrastructure.
+
+My experience in buying and reselling computer hardware has also shaped my interest in entrepreneurship, analytical decision-making and practical problem-solving.
+
+### Areas of interest
+
+| Area | Focus |
+| --- | --- |
+| Artificial Intelligence | Machine learning, NLP and retrieval-augmented generation (RAG) |
+| Automation | AI agents and intelligent workflows |
+| Cybersecurity | Security fundamentals and network analysis |
+| Infrastructure | Self-hosting, Linux and containerized services |
+
+### Technical toolkit
+
+| Category | Technologies |
+| --- | --- |
+| Programming | Python, C#, .NET |
+| Development | Git, GitHub, VS Code |
+| Infrastructure | Linux, Docker, TrueNAS |
+| Currently exploring | RAG, n8n, cybersecurity tools |
+
+### Education
+
+**BSc Artificial Intelligence**  
+Utrecht University, Netherlands
+
+### Projects
+
+This profile will document selected personal and academic projects, with a focus on clear documentation, reproducible implementations and practical applications.
+
+---
+
+<p align="center"><sub>Artificial Intelligence · Software Engineering · Continuous Learning</sub></p>
