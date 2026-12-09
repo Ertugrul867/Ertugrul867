@@ -21,13 +21,17 @@ My experience in buying and reselling computer hardware has also shaped my inter
 
 ### Technical skills
 
-| Category | Knowledge and practical experience |
+| Category | Technologies and knowledge |
 | --- | --- |
-| Programming | Python, C#, .NET |
+| Programming & databases | Python, C#, .NET, SQL |
+| Machine learning & deep learning | PyTorch, scikit-learn |
+| Data science | NumPy, pandas, Jupyter Notebook |
+| Language models & AI tooling | Hugging Face, Ollama |
 | Computer science | Data structures, algorithms, object-oriented programming |
-| Artificial intelligence | Cognitive modelling, computational semantics, AI fundamentals |
-| Development tools | Git, GitHub, VS Code |
-| Infrastructure | Docker, Linux, TrueNAS SCALE, self-hosted services |
+| AI foundations | Cognitive modelling, computational semantics, AI fundamentals |
+| Development & deployment | Git, GitHub, VS Code, Vercel |
+| Operating systems & virtualization | Linux, Windows Server, Proxmox VE, virtual machines |
+| Infrastructure & self-hosting | Docker, TrueNAS SCALE, self-hosted services |
 | Systems & hardware | PC hardware, system configuration, troubleshooting |
 
 ### Currently developing
