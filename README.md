@@ -47,11 +47,11 @@ Utrecht University, Netherlands
 
 ### Projects
 
-**[Agent Pipeline Studio](https://github.com/Ertugrul867/agent-pipeline-studio)**  
+**[AI Agent & Workflow Automation](https://github.com/Ertugrul867/agent-pipeline-studio)**  
 AI agent that prepares business processes instead of executing them blindly: RAG over policy documents, lookups in business systems, per-sentence citations, rule-based guardrails, human approval and an audit log. Three scenarios (customer service, HR, accounts payable), per-stage evaluation, and support for OpenAI, Claude, local Ollama or a no-key demo mode.  
 `Python` `FastAPI` `BM25 + embeddings` `LLM structured output` `pytest`
 
-**[KnowledgeOps](https://github.com/Ertugrul867/enterprise-ai-knowledge-system)**  
+**[Retrieval-Augmented Generation (RAG)](https://github.com/Ertugrul867/enterprise-ai-knowledge-system)**  
 RAG prototype for question answering over your own documents, with sentence-aware chunking, Dutch stemming, near-duplicate removal and validated per-sentence citations, followed by human review.  
 `Python` `FastAPI` `RAG` `OpenAI`
 
