@@ -19,14 +19,22 @@ My experience in buying and reselling computer hardware has also shaped my inter
 | Cybersecurity | Security fundamentals and network analysis |
 | Infrastructure | Self-hosting, Linux and containerized services |
 
-### Technical toolkit
+### Technical skills
 
-| Category | Technologies |
+| Category | Knowledge and practical experience |
 | --- | --- |
 | Programming | Python, C#, .NET |
-| Development | Git, GitHub, VS Code |
-| Infrastructure | Linux, Docker, TrueNAS |
-| Currently exploring | RAG, n8n, cybersecurity tools |
+| Computer science | Data structures, algorithms, object-oriented programming |
+| Artificial intelligence | Cognitive modelling, computational semantics, AI fundamentals |
+| Development tools | Git, GitHub, VS Code |
+| Infrastructure | Docker, Linux, TrueNAS SCALE, self-hosted services |
+| Systems & hardware | PC hardware, system configuration, troubleshooting |
+
+### Currently developing
+
+- **Applied AI:** retrieval-augmented generation (RAG), LLM applications and AI agents
+- **Automation:** n8n and intelligent workflows
+- **Cybersecurity:** network security, SIEM concepts, incident response and security frameworks
 
 ### Education
 
